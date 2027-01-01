@@ -2,6 +2,8 @@
 *.tfstate
 *.tfstate.*
 *.tfvars
+*.tfplan
+tfplan
 .venv/
 __pycache__/
 .env

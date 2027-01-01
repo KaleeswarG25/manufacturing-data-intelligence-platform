@@ -1,4 +1,4 @@
-﻿SELECT
+SELECT
     deviceId,
     plant,
     AVG(temperatureC) AS averageTemperature,
