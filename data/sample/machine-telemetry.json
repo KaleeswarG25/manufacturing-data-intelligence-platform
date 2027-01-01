@@ -1,0 +1,167 @@
+﻿[
+  {
+    "eventTime": "2027-01-01T10:00:00Z",
+    "deviceId": "cnc-press-01",
+    "machineType": "CNC_Press",
+    "plant": "eastus",
+    "lineId": "line-A",
+    "temperatureC": 78.4,
+    "vibration": 1.2,
+    "rpm": 1450,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:01:00Z",
+    "deviceId": "cnc-press-01",
+    "machineType": "CNC_Press",
+    "plant": "eastus",
+    "lineId": "line-A",
+    "temperatureC": 91.8,
+    "vibration": 3.9,
+    "rpm": 1520,
+    "status": "WARNING"
+  },
+  {
+    "eventTime": "2027-01-01T10:02:00Z",
+    "deviceId": "cnc-press-01",
+    "machineType": "CNC_Press",
+    "plant": "eastus",
+    "lineId": "line-A",
+    "temperatureC": 98.6,
+    "vibration": 5.4,
+    "rpm": 1610,
+    "status": "CRITICAL"
+  },
+  {
+    "eventTime": "2027-01-01T10:00:30Z",
+    "deviceId": "weld-robot-02",
+    "machineType": "Robotic_Welder",
+    "plant": "eastus",
+    "lineId": "line-B",
+    "temperatureC": 64.2,
+    "vibration": 0.8,
+    "rpm": 0,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:01:30Z",
+    "deviceId": "weld-robot-02",
+    "machineType": "Robotic_Welder",
+    "plant": "eastus",
+    "lineId": "line-B",
+    "temperatureC": 66.5,
+    "vibration": 0.9,
+    "rpm": 0,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:02:30Z",
+    "deviceId": "hydraulic-pump-03",
+    "machineType": "Hydraulic_Pump",
+    "plant": "westus",
+    "lineId": "line-A",
+    "temperatureC": 72.1,
+    "vibration": 1.6,
+    "rpm": 1200,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:03:30Z",
+    "deviceId": "hydraulic-pump-03",
+    "machineType": "Hydraulic_Pump",
+    "plant": "westus",
+    "lineId": "line-A",
+    "temperatureC": 88.4,
+    "vibration": 4.2,
+    "rpm": 1310,
+    "status": "WARNING"
+  },
+  {
+    "eventTime": "2027-01-01T10:04:00Z",
+    "deviceId": "conveyor-motor-04",
+    "machineType": "Drive_Motor",
+    "plant": "centralus",
+    "lineId": "line-C",
+    "temperatureC": 55.0,
+    "vibration": 0.6,
+    "rpm": 980,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:04:30Z",
+    "deviceId": "conveyor-motor-04",
+    "machineType": "Drive_Motor",
+    "plant": "centralus",
+    "lineId": "line-C",
+    "temperatureC": 56.3,
+    "vibration": 0.7,
+    "rpm": 985,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:05:00Z",
+    "deviceId": "cnc-mill-05",
+    "machineType": "CNC_Mill",
+    "plant": "westus",
+    "lineId": "line-B",
+    "temperatureC": 82.0,
+    "vibration": 2.1,
+    "rpm": 2200,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:05:30Z",
+    "deviceId": "cnc-mill-05",
+    "machineType": "CNC_Mill",
+    "plant": "westus",
+    "lineId": "line-B",
+    "temperatureC": 94.7,
+    "vibration": 4.8,
+    "rpm": 2450,
+    "status": "CRITICAL"
+  },
+  {
+    "eventTime": "2027-01-01T10:06:00Z",
+    "deviceId": "cnc-press-01",
+    "machineType": "CNC_Press",
+    "plant": "eastus",
+    "lineId": "line-A",
+    "temperatureC": 81.2,
+    "vibration": 1.5,
+    "rpm": 1440,
+    "status": "OK"
+  },
+  {
+    "eventTime": "2027-01-01T10:06:30Z",
+    "deviceId": "weld-robot-02",
+    "machineType": "Robotic_Welder",
+    "plant": "eastus",
+    "lineId": "line-B",
+    "temperatureC": null,
+    "vibration": 1.0,
+    "rpm": 0,
+    "status": "SENSOR_ERROR"
+  },
+  {
+    "eventTime": "2027-01-01T10:07:00Z",
+    "deviceId": "hydraulic-pump-03",
+    "machineType": "Hydraulic_Pump",
+    "plant": "westus",
+    "lineId": "line-A",
+    "temperatureC": -5.0,
+    "vibration": 0.4,
+    "rpm": 1190,
+    "status": "ANOMALY"
+  },
+  {
+    "eventTime": "2027-01-01T10:07:30Z",
+    "deviceId": "conveyor-motor-04",
+    "machineType": "Drive_Motor",
+    "plant": "centralus",
+    "lineId": "line-C",
+    "temperatureC": 61.8,
+    "vibration": 2.9,
+    "rpm": 1050,
+    "status": "WARNING"
+  }
+]

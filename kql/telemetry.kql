@@ -1,0 +1,49 @@
+﻿// 1. Create the MachineTelemetry table
+.create table MachineTelemetry (
+    EventTime: datetime,
+    DeviceId: string,
+    Plant: string,
+    TemperatureC: real,
+    Vibration: real
+)
+
+// 2. Ingest sample telemetry
+.set-or-append MachineTelemetry <|
+datatable(
+    EventTime:datetime,
+    DeviceId:string,
+    Plant:string,
+    TemperatureC:real,
+    Vibration:real
+)
+[
+    datetime(2027-01-01T10:00:00Z),
+    "cnc-press-01", "eastus", 78.4, 1.2,
+
+    datetime(2027-01-01T10:01:00Z),
+    "cnc-press-01", "eastus", 91.8, 3.9,
+
+    datetime(2027-01-01T10:02:00Z),
+    "cnc-press-02", "westus", 72.1, 0.9,
+
+    datetime(2027-01-01T10:03:00Z),
+    "cnc-press-01", "eastus", 94.2, 4.4
+]
+
+// 3. Overheating detection
+MachineTelemetry
+| where TemperatureC > 85
+| summarize
+    AverageTemperature = avg(TemperatureC),
+    MaximumVibration = max(Vibration),
+    AlertCount = count()
+    by DeviceId, Plant
+| order by AverageTemperature desc
+
+// 4. Vibration analysis
+MachineTelemetry
+| summarize
+    AverageVibration = avg(Vibration),
+    MaximumVibration = max(Vibration)
+    by DeviceId
+| order by MaximumVibration desc
